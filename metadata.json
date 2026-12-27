@@ -1,0 +1,6 @@
+{
+  "name": "AetherVoxel 4K",
+  "description": "4K beat-synchronized 3D voxel scenic montage studio with custom animated worlds, smooth camera choreography, and downloadable 4K video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
